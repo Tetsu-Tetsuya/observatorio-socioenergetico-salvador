@@ -1,17 +1,44 @@
+// Dados FICTÍCIOS usados apenas em desenvolvimento e testes (VITE_DATA_MODE=mock).
+// Os dados reais vêm do Supabase, carregados pelo ETL em /etl.
 import type { DataService } from './contracts'
-import type { EnergyPoint, Indicator, Observation, Source, Territory } from '../types/data'
-export const territories: Territory[] = [{ id: 'beiru', name: 'Beiru/Tancredo Neves', type: 'Bairro' }, { id: 'pernambues', name: 'Pernambués', type: 'Bairro' }, { id: 'bahia', name: 'Bahia', type: 'Estado' }]
-export const sources: Source[] = [{ id: 'ibge', institution: 'IBGE', title: 'Censo Demográfico 2022', url: 'https://www.ibge.gov.br/estatisticas/sociais/populacao/22827-censo-demografico-2022.html', accessedAt: '2026-11-11' }, { id: 'ipea', institution: 'IPEA', title: 'Atlas da Vulnerabilidade Social', url: 'http://ivs.ipea.gov.br/', accessedAt: '2026-11-11' }, { id: 'epe', institution: 'EPE', title: 'Anuário Estatístico de Energia Elétrica', url: 'https://www.epe.gov.br/pt/publicacoes-dados-abertos/dados-abertos/dados-do-anuario-estatistico-de-energia-eletrica', accessedAt: '2026-11-11' }]
-export const indicators: Indicator[] = [
- { id:'pop', name:'População residente', description:'Pessoas residentes no território.', dimension:'Demográfica', unit:'pessoas', methodology:'A confirmar com a base validada.', classification:'Dado observado', scale:'Bairro', limitations:'Valor demonstrativo; não representa dado oficial.' },
- { id:'homes', name:'Domicílios particulares', description:'Quantidade de domicílios particulares.', dimension:'Habitacional', unit:'domicílios', methodology:'A confirmar com a base validada.', classification:'Dado observado', scale:'Bairro', limitations:'Valor demonstrativo; não representa dado oficial.' },
- { id:'income', name:'Rendimento mensal', description:'Rendimento médio mensal.', dimension:'Econômica', unit:'R$', methodology:'A confirmar com a base validada.', classification:'Proxy/estimativa', scale:'Bairro', limitations:'Comparação depende de definição e período compatíveis.' },
- { id:'infra', name:'Infraestrutura habitacional', description:'Índice de condições habitacionais.', dimension:'Habitacional', unit:'%', methodology:'Indicador demonstrativo, fórmula pendente.', classification:'Indicador derivado', scale:'Bairro', limitations:'Não é índice oficial.' },
- { id:'urban', name:'Infraestrutura urbana', description:'Cobertura urbana contextual.', dimension:'Urbana', unit:'%', methodology:'Indicador demonstrativo, fórmula pendente.', classification:'Proxy/estimativa', scale:'Bairro', limitations:'Não é dado oficial.' },
- { id:'energy', name:'Consumo residencial', description:'Consumo residencial de energia.', dimension:'Energética', unit:'GWh', methodology:'Série estadual demonstrativa.', classification:'Dado observado', scale:'Estado', limitations:'Escala Bahia; não pode ser atribuída aos bairros.' }
+import type { Indicator, Observation, Source, Territory } from '../types/data'
+
+export const territories: Territory[] = [
+  { id: 'salvador', name: 'Salvador', type: 'Município', focus: false },
+  { id: 'beiru', name: 'Beiru/Tancredo Neves', type: 'Bairro', parentTerritoryId: 'salvador', focus: true },
+  { id: 'pernambues', name: 'Pernambués', type: 'Bairro', parentTerritoryId: 'salvador', focus: true },
+  { id: 'bahia', name: 'Bahia', type: 'Estado', focus: false },
 ]
-export const observations: Observation[] = [
- ['beiru','pop',42180],['pernambues','pop',64320],['beiru','homes',12740],['pernambues','homes',19580],['beiru','income',1460],['pernambues','income',1710],['beiru','infra',61],['pernambues','infra',68],['beiru','urban',57],['pernambues','urban',66]
-].map(([territoryId,indicatorId,value], i) => ({ id:`obs-${i}`, territoryId:territoryId as string, indicatorId:indicatorId as string, value:value as number, sourceId:'ibge', year:2022 }))
-export const energySeries: EnergyPoint[] = [{year:2019,consumo:10600,consumidores:4400},{year:2020,consumo:10940,consumidores:4530},{year:2021,consumo:11210,consumidores:4660},{year:2022,consumo:11580,consumidores:4800},{year:2023,consumo:11890,consumidores:4930}]
-export const mockService: DataService = { async getTerritories(){return territories}, async getIndicators(){return indicators}, async getObservations(filters={}){return observations.filter(o => (!filters.territoryIds || filters.territoryIds.includes(o.territoryId)) && (!filters.indicatorIds || filters.indicatorIds.includes(o.indicatorId)))}, async getSources(){return sources}, async getEnergySeries(){return energySeries}, async getTerritoryGeoJSON(){return null} }
+export const sources: Source[] = [
+  { id: 'ibge', institution: 'IBGE', title: 'Censo Demográfico 2022 (demonstrativo)', url: 'https://www.ibge.gov.br/estatisticas/sociais/populacao/22827-censo-demografico-2022.html', accessedAt: '2026-12-04' },
+  { id: 'epe', institution: 'EPE', title: 'Anuário Estatístico de Energia Elétrica (demonstrativo)', url: 'https://www.epe.gov.br/', accessedAt: '2026-12-04' },
+]
+const base = { methodology: 'Valor fictício.', limitations: 'Demonstrativo; não é dado oficial.' }
+export const indicators: Indicator[] = [
+  { ...base, id: 'pop', name: 'População residente', description: 'Pessoas residentes.', dimension: 'Demográfica', unit: 'pessoas', classification: 'Dado observado', scale: 'Bairro', order: 1 },
+  { ...base, id: 'dom_ocupados', name: 'Domicílios particulares ocupados', description: 'Domicílios.', dimension: 'Demográfica', unit: 'domicílios', classification: 'Dado observado', scale: 'Bairro', order: 2 },
+  { ...base, id: 'pct_agua_rede', name: 'Abastecimento por rede geral', description: 'Domicílios com rede geral.', dimension: 'Habitacional', unit: '%', formula: 'a/b*100', classification: 'Indicador derivado', scale: 'Bairro', order: 10 },
+  { ...base, id: 'pct_esgoto_adequado', name: 'Esgotamento adequado', description: 'Rede geral ou fossa ligada à rede.', dimension: 'Habitacional', unit: '%', formula: 'a/b*100', classification: 'Indicador derivado', scale: 'Bairro', order: 11 },
+  { ...base, id: 'consumo_res_ba', name: 'Consumo residencial de energia', description: 'Consumo residencial na Bahia.', dimension: 'Energética', unit: 'GWh', classification: 'Dado observado', scale: 'Estado', order: 50 },
+  { ...base, id: 'consumidores_res_ba', name: 'Consumidores residenciais', description: 'Unidades consumidoras residenciais.', dimension: 'Energética', unit: 'unidades', classification: 'Dado observado', scale: 'Estado', order: 51 },
+]
+const rows: [string, string, number, string, number][] = [
+  ['salvador', 'pop', 2400000, 'ibge', 2022], ['beiru', 'pop', 40000, 'ibge', 2022], ['pernambues', 'pop', 60000, 'ibge', 2022],
+  ['salvador', 'dom_ocupados', 900000, 'ibge', 2022], ['beiru', 'dom_ocupados', 14000, 'ibge', 2022], ['pernambues', 'dom_ocupados', 22000, 'ibge', 2022],
+  ['salvador', 'pct_agua_rede', 98, 'ibge', 2022], ['beiru', 'pct_agua_rede', 97, 'ibge', 2022], ['pernambues', 'pct_agua_rede', 99, 'ibge', 2022],
+  ['salvador', 'pct_esgoto_adequado', 90, 'ibge', 2022], ['beiru', 'pct_esgoto_adequado', 85, 'ibge', 2022], ['pernambues', 'pct_esgoto_adequado', 92, 'ibge', 2022],
+  ...[2020, 2021, 2022, 2023, 2024].flatMap((y, i): [string, string, number, string, number][] => [
+    ['bahia', 'consumo_res_ba', 7000 + i * 300, 'epe', y], ['bahia', 'consumidores_res_ba', 5000000 + i * 100000, 'epe', y],
+  ]),
+]
+export const observations: Observation[] = rows.map(([territoryId, indicatorId, value, sourceId, year], i) => ({ id: `demo-${i}`, territoryId, indicatorId, value, sourceId, year, status: 'disponivel' }))
+
+export const mockService: DataService = {
+  async getTerritories() { return territories },
+  async getIndicators() { return indicators },
+  async getObservations(f = {}) {
+    return observations.filter(o => (!f.territoryIds || f.territoryIds.includes(o.territoryId)) && (!f.indicatorIds || f.indicatorIds.includes(o.indicatorId)) && (!f.year || f.year === o.year))
+  },
+  async getSources() { return sources },
+  async getGeometries() { return null },
+}
