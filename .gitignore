@@ -5,3 +5,8 @@ coverage
 .env.local
 tmp/
 .vercel
+# arquivos oficiais brutos (baixe conforme etl/README.md); os processados são versionados
+data/raw/*
+!data/raw/README.md
+__pycache__/
+data/processed/epe_residencial_ba.csv

@@ -1,0 +1,173 @@
+id,nome,codigo_ibge,tipo,territorio_pai_id,em_foco
+bahia,Bahia,29,Estado,,False
+salvador,Salvador,2927408,Município,bahia,False
+acupe,Acupe,2927408001,Bairro,salvador,False
+aeroporto,Aeroporto,2927408002,Bairro,salvador,False
+aguas-claras,Águas Claras,2927408003,Bairro,salvador,False
+alto-da-terezinha,Alto da Terezinha,2927408004,Bairro,salvador,False
+alto-das-pombas,Alto das Pombas,2927408005,Bairro,salvador,False
+alto-do-cabrito,Alto do Cabrito,2927408006,Bairro,salvador,False
+alto-do-coqueirinho,Alto do Coqueirinho,2927408007,Bairro,salvador,False
+amaralina,Amaralina,2927408008,Bairro,salvador,False
+areia-branca,Areia Branca,2927408009,Bairro,salvador,False
+arenoso,Arenoso,2927408010,Bairro,salvador,False
+arraial-do-retiro,Arraial do Retiro,2927408011,Bairro,salvador,False
+bairro-da-paz,Bairro da Paz,2927408012,Bairro,salvador,False
+baixa-de-quintas,Baixa de Quintas,2927408013,Bairro,salvador,False
+barbalho,Barbalho,2927408014,Bairro,salvador,False
+barra,Barra,2927408015,Bairro,salvador,False
+barreiras,Barreiras,2927408016,Bairro,salvador,False
+barris,Barris,2927408017,Bairro,salvador,False
+beiru-tancredo-neves,Beiru/Tancredo Neves,2927408018,Bairro,salvador,True
+boa-viagem,Boa Viagem,2927408019,Bairro,salvador,False
+boa-vista-de-brotas,Boa Vista de Brotas,2927408020,Bairro,salvador,False
+boa-vista-de-sao-caetano,Boa Vista de São Caetano,2927408021,Bairro,salvador,False
+boca-da-mata,Boca da Mata,2927408022,Bairro,salvador,False
+boca-do-rio,Boca do Rio,2927408023,Bairro,salvador,False
+bom-jua,Bom Juá,2927408024,Bairro,salvador,False
+bonfim,Bonfim,2927408025,Bairro,salvador,False
+brotas,Brotas,2927408026,Bairro,salvador,False
+cabula,Cabula,2927408027,Bairro,salvador,False
+cabula-vi,Cabula VI,2927408028,Bairro,salvador,False
+caixa-d-agua,Caixa D'água,2927408029,Bairro,salvador,False
+cajazeiras-ii,Cajazeiras II,2927408030,Bairro,salvador,False
+cajazeiras-iv,Cajazeiras IV,2927408031,Bairro,salvador,False
+cajazeiras-v,Cajazeiras V,2927408032,Bairro,salvador,False
+cajazeiras-vi,Cajazeiras VI,2927408033,Bairro,salvador,False
+cajazeiras-vii,Cajazeiras VII,2927408034,Bairro,salvador,False
+cajazeiras-viii,Cajazeiras VIII,2927408035,Bairro,salvador,False
+cajazeiras-x,Cajazeiras X,2927408036,Bairro,salvador,False
+cajazeiras-xi,Cajazeiras XI,2927408037,Bairro,salvador,False
+calabar,Calabar,2927408038,Bairro,salvador,False
+calabetao,Calabetão,2927408039,Bairro,salvador,False
+calcada,Calçada,2927408040,Bairro,salvador,False
+caminho-das-arvores,Caminho das Árvores,2927408041,Bairro,salvador,False
+caminho-de-areia,Caminho de Areia,2927408042,Bairro,salvador,False
+campinas-de-piraja,Campinas de Pirajá,2927408043,Bairro,salvador,False
+canabrava,Canabrava,2927408044,Bairro,salvador,False
+candeal,Candeal,2927408045,Bairro,salvador,False
+canela,Canela,2927408046,Bairro,salvador,False
+capelinha,Capelinha,2927408047,Bairro,salvador,False
+cassange,Cassange,2927408048,Bairro,salvador,False
+castelo-branco,Castelo Branco,2927408049,Bairro,salvador,False
+centro,Centro,2927408050,Bairro,salvador,False
+centro-administrativo-da-bahia-cab,Centro Administrativo da Bahia - CAB,2927408051,Bairro,salvador,False
+centro-historico,Centro Histórico,2927408052,Bairro,salvador,False
+chapada-do-rio-vermelho,Chapada do Rio Vermelho,2927408053,Bairro,salvador,False
+cidade-nova,Cidade Nova,2927408054,Bairro,salvador,False
+comercio,Comércio,2927408055,Bairro,salvador,False
+cosme-de-farias,Cosme de Farias,2927408056,Bairro,salvador,False
+costa-azul,Costa Azul,2927408057,Bairro,salvador,False
+coutos,Coutos,2927408058,Bairro,salvador,False
+curuzu,Curuzu,2927408059,Bairro,salvador,False
+dom-avelar,Dom Avelar,2927408060,Bairro,salvador,False
+doron,Doron,2927408061,Bairro,salvador,False
+engenho-velho-da-federacao,Engenho Velho da Federação,2927408062,Bairro,salvador,False
+engenho-velho-de-brotas,Engenho Velho de Brotas,2927408063,Bairro,salvador,False
+engomadeira,Engomadeira,2927408064,Bairro,salvador,False
+fazenda-coutos,Fazenda Coutos,2927408065,Bairro,salvador,False
+fazenda-grande-do-retiro,Fazenda Grande do Retiro,2927408066,Bairro,salvador,False
+fazenda-grande-i,Fazenda Grande I,2927408067,Bairro,salvador,False
+fazenda-grande-ii,Fazenda Grande II,2927408068,Bairro,salvador,False
+fazenda-grande-iii,Fazenda Grande III,2927408069,Bairro,salvador,False
+fazenda-grande-iv,Fazenda Grande IV,2927408070,Bairro,salvador,False
+federacao,Federação,2927408071,Bairro,salvador,False
+garcia,Garcia,2927408072,Bairro,salvador,False
+graca,Graça,2927408073,Bairro,salvador,False
+granjas-rurais-presidente-vargas,Granjas Rurais Presidente Vargas,2927408074,Bairro,salvador,False
+iapi,IAPI,2927408075,Bairro,salvador,False
+imbui,Imbuí,2927408076,Bairro,salvador,False
+itacaranha,Itacaranha,2927408077,Bairro,salvador,False
+itaigara,Itaigara,2927408078,Bairro,salvador,False
+itapua,Itapuã,2927408079,Bairro,salvador,False
+itinga,Itinga,2927408080,Bairro,salvador,False
+jaguaripe-i,Jaguaripe I,2927408081,Bairro,salvador,False
+jardim-armacao,Jardim Armação,2927408082,Bairro,salvador,False
+jardim-cajazeiras,Jardim Cajazeiras,2927408083,Bairro,salvador,False
+jardim-das-margaridas,Jardim das Margaridas,2927408084,Bairro,salvador,False
+jardim-nova-esperanca,Jardim Nova Esperança,2927408085,Bairro,salvador,False
+jardim-santo-inacio,Jardim Santo Inácio,2927408086,Bairro,salvador,False
+lapinha,Lapinha,2927408087,Bairro,salvador,False
+liberdade,Liberdade,2927408088,Bairro,salvador,False
+lobato,Lobato,2927408089,Bairro,salvador,False
+luiz-anselmo,Luiz Anselmo,2927408090,Bairro,salvador,False
+macaubas,Macaúbas,2927408091,Bairro,salvador,False
+mangueira,Mangueira,2927408092,Bairro,salvador,False
+marechal-rondon,Marechal Rondon,2927408093,Bairro,salvador,False
+mares,Mares,2927408094,Bairro,salvador,False
+massaranduba,Massaranduba,2927408095,Bairro,salvador,False
+mata-escura,Mata Escura,2927408096,Bairro,salvador,False
+matatu,Matatu,2927408097,Bairro,salvador,False
+monte-serrat,Monte Serrat,2927408098,Bairro,salvador,False
+moradas-da-lagoa,Moradas da Lagoa,2927408099,Bairro,salvador,False
+mussurunga,Mussurunga,2927408100,Bairro,salvador,False
+narandiba,Narandiba,2927408101,Bairro,salvador,False
+nazare,Nazaré,2927408102,Bairro,salvador,False
+nordeste-do-amaralina,Nordeste do Amaralina,2927408103,Bairro,salvador,False
+nova-brasilia,Nova Brasília,2927408104,Bairro,salvador,False
+nova-constituinte,Nova Constituinte,2927408105,Bairro,salvador,False
+nova-esperanca,Nova Esperança,2927408106,Bairro,salvador,False
+nova-sussuarana,Nova Sussuarana,2927408107,Bairro,salvador,False
+novo-horizonte,Novo Horizonte,2927408108,Bairro,salvador,False
+novo-marotinho,Novo Marotinho,2927408109,Bairro,salvador,False
+ondina,Ondina,2927408110,Bairro,salvador,False
+palestina,Palestina,2927408111,Bairro,salvador,False
+paripe,Paripe,2927408112,Bairro,salvador,False
+patamares,Patamares,2927408113,Bairro,salvador,False
+pau-da-lima,Pau da Lima,2927408114,Bairro,salvador,False
+pau-miudo,Pau Miúdo,2927408115,Bairro,salvador,False
+periperi,Periperi,2927408116,Bairro,salvador,False
+pernambues,Pernambués,2927408117,Bairro,salvador,True
+pero-vaz,Pero Vaz,2927408118,Bairro,salvador,False
+piata,Piatã,2927408119,Bairro,salvador,False
+piraja,Pirajá,2927408120,Bairro,salvador,False
+pituacu,Pituaçu,2927408121,Bairro,salvador,False
+pituba,Pituba,2927408122,Bairro,salvador,False
+plataforma,Plataforma,2927408123,Bairro,salvador,False
+porto-seco-piraja,Porto Seco Pirajá,2927408124,Bairro,salvador,False
+praia-grande,Praia Grande,2927408125,Bairro,salvador,False
+resgate,Resgate,2927408126,Bairro,salvador,False
+retiro,Retiro,2927408127,Bairro,salvador,False
+ribeira,Ribeira,2927408128,Bairro,salvador,False
+rio-sena,Rio Sena,2927408129,Bairro,salvador,False
+rio-vermelho,Rio Vermelho,2927408130,Bairro,salvador,False
+roma,Roma,2927408131,Bairro,salvador,False
+saboeiro,Saboeiro,2927408132,Bairro,salvador,False
+santa-cruz,Santa Cruz,2927408133,Bairro,salvador,False
+santa-luzia,Santa Luzia,2927408134,Bairro,salvador,False
+santa-monica,Santa Mônica,2927408135,Bairro,salvador,False
+santo-agostinho,Santo Agostinho,2927408136,Bairro,salvador,False
+santo-antonio,Santo Antônio,2927408137,Bairro,salvador,False
+sao-caetano,São Caetano,2927408138,Bairro,salvador,False
+sao-cristovao,São Cristóvão,2927408139,Bairro,salvador,False
+sao-goncalo,São Gonçalo,2927408140,Bairro,salvador,False
+sao-joao-do-cabrito,São João do Cabrito,2927408141,Bairro,salvador,False
+sao-marcos,São Marcos,2927408142,Bairro,salvador,False
+sao-rafael,São Rafael,2927408143,Bairro,salvador,False
+sao-tome,São Tomé,2927408144,Bairro,salvador,False
+saramandaia,Saramandaia,2927408145,Bairro,salvador,False
+saude,Saúde,2927408146,Bairro,salvador,False
+sete-de-abril,Sete de Abril,2927408147,Bairro,salvador,False
+stella-maris,Stella Maris,2927408148,Bairro,salvador,False
+stiep,STIEP,2927408149,Bairro,salvador,False
+sussuarana,Sussuarana,2927408150,Bairro,salvador,False
+tororo,Tororó,2927408151,Bairro,salvador,False
+trobogy,Trobogy,2927408152,Bairro,salvador,False
+uruguai,Uruguai,2927408153,Bairro,salvador,False
+vale-das-pedrinhas,Vale das Pedrinhas,2927408154,Bairro,salvador,False
+vale-dos-lagos,Vale dos Lagos,2927408155,Bairro,salvador,False
+valeria,Valéria,2927408156,Bairro,salvador,False
+vila-canaria,Vila Canária,2927408157,Bairro,salvador,False
+vila-laura,Vila Laura,2927408158,Bairro,salvador,False
+vila-ruy-barbosa-jardim-cruzeiro,Vila Ruy Barbosa/Jardim Cruzeiro,2927408159,Bairro,salvador,False
+vitoria,Vitória,2927408160,Bairro,salvador,False
+ilha-bom-jesus-dos-passos,Ilha Bom Jesus dos Passos,2927408161,Bairro,salvador,False
+ilha-de-mare,Ilha de Maré,2927408162,Bairro,salvador,False
+ilha-dos-frades-ilha-de-santo-antonio,Ilha dos Frades/Ilha de Santo Antônio,2927408163,Bairro,salvador,False
+chame-chame,Chame-Chame,2927408164,Bairro,salvador,False
+colinas-de-periperi,Colinas de Periperi,2927408165,Bairro,salvador,False
+dois-de-julho,Dois de Julho,2927408166,Bairro,salvador,False
+horto-florestal,Horto Florestal,2927408167,Bairro,salvador,False
+ilha-amarela,Ilha Amarela,2927408168,Bairro,salvador,False
+mirantes-de-periperi,Mirantes de Periperi,2927408169,Bairro,salvador,False
+vista-alegre,Vista Alegre,2927408170,Bairro,salvador,False
